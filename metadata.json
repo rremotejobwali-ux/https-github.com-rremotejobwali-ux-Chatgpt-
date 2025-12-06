@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Pro Chat",
+  "description": "A fully functional AI chatbot powered by Google Gemini 2.5 Flash. Features include real-time streaming responses, conversation history, and high-accuracy answers using Google Search grounding.",
+  "requestFramePermissions": []
+}
